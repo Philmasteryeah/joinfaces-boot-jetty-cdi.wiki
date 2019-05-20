@@ -1,4 +1,3 @@
-# Why
 - redis is a threadsafe in memory key value store
 - used to store the http session
 
