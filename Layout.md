@@ -7,6 +7,12 @@
 - JQuery
 - TODO
 
-### How to add own layout adjustments
+## How to...
+- do tutorial stuff here
+### generate own theme.css
+- with sass
+- TODO further tutorial
+
+### add own layout adjustments
 - without !important
 - TODO
